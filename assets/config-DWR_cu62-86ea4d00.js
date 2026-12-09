@@ -1,0 +1,1 @@
+import{b7 as t,b8 as o}from"./index-DXdrJLcm-86ea4d00.js";import"./react-BNEptbwn-86ea4d00.js";import"./motion-xqCDm5A1-86ea4d00.js";const a="vurq2m/";function i(){return o().adblock?"/fairs/":"/piers/"}function e(){const r=i();return t(r)}export{a as PROXY_PREFIX,e as resolve_7x4Url,i as _ox6Path};
