@@ -1,0 +1,1 @@
+import{bB as o,eJ as r}from"./index-BirVKQon-72ca1b17.js";import"./kit-B9l8mzOk-72ca1b17.js";import"./react-dtHzWP16-72ca1b17.js";import"./motion-7TIDgxHi-72ca1b17.js";const e="yjaa4t/";function i(){return r().adblock?"/brook/":"/glen/"}function l(){const t=i();return o(t)}export{e as PROXY_PREFIX,l as resolve_camUrl,i as _flpPath};
